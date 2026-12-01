@@ -41,18 +41,12 @@
             <p class="text-wrap mb-10">Jl. Raya Pasar Kecapi No. 36 B, Kel. Jatirahayu, Kec. Pd. Melati, Kota Bekasi, Jawa Barat 17414</p>
 
             <p>
-                HP : +62 81382087708
+                HP : +62 852 2197 9613
             </p>
 
             <ul class="mt-2">
                 <li>
                     <a href="mailto:amk@alifyamudatk.com">amk@alifyamudatk.com</a>
-                </li>
-                <li>
-                    <a href="mailto:fadil@alifyamudatk.com">fadil@alifyamudatk.com</a>
-                </li>
-                <li>
-                    <a href="mailto:salesfadil@alifyamudatk.com">salesfadil@alifyamudatk.com</a>
                 </li>
             </ul>
             

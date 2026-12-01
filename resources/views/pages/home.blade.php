@@ -209,44 +209,23 @@
             {{-- About Us Content --}}
 
             <div class="bg-[#FF7A3D] p-3 md:p-10">
-                <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
-                    <div>
-                        <h4 class="font-bold text-lg mb-2">About Us</h4>
-                        <h1 class="font-bold text-3xl md:text-4xl mb-2">
-                            PT. Alifya Muda Karya
-                            <br>
-                            was started at the year 2020
-                        </h1>
-                        <p class="text-justify text-base/7 text-balance">
-                            Starting from our awareness to support the operations of the oil and gas, geothermal, power
-                            energy
-                            and development industries. We are very confident in our experience and ability to resolve
-                            issues,
-                            problems both upstream and midstream in the oil and gas industry. Our focus in the future is not
-                            only to succeed in procuring goods but to provide the best value from our services. We are proud
-                            to
-                            provide the best service until the success of your company’s industrial activities.
-                        </p>
-                    </div>
-
-                    <div class="grid grid-cols-1 gap-2 md:grid-cols-2">
-                        <div class="p-3">
-                            <h2 class="text-4xl font-bold mb-3">512+</h2>
-                            <h2 class="text-base text-wrap">Successfully Project Finished</h2>
-                        </div>
-                        <div class="p-3">
-                            <h2 class="text-4xl font-bold mb-3">25+</h2>
-                            <h2 class="text-base text-wrap">Years of experience with proud</h2>
-                        </div>
-                        <div class="p-3">
-                            <h2 class="text-4xl font-bold mb-3">1120+</h2>
-                            <h2 class="text-base text-wrap">Revenue in 2017 investmen</h2>
-                        </div>
-                        <div class="p-3">
-                            <h2 class="text-4xl font-bold mb-3">1520+</h2>
-                            <h2 class="text-base text-wrap">Colleagues & counting more daily</h2>
-                        </div>
-                    </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-2">About Us</h4>
+                    <h1 class="font-bold text-3xl md:text-4xl mb-2">
+                        PT. Alifya Muda Karya
+                        <br>
+                        was started at the year 2020
+                    </h1>
+                    <p class="text-justify text-base/7 text-balance">
+                        Starting from our awareness to support the operations of the oil and gas, geothermal, power
+                        energy
+                        and development industries. We are very confident in our experience and ability to resolve
+                        issues,
+                        problems both upstream and midstream in the oil and gas industry. Our focus in the future is not
+                        only to succeed in procuring goods but to provide the best value from our services. We are proud
+                        to
+                        provide the best service until the success of your company’s industrial activities.
+                    </p>
                 </div>
             </div>
         </div>

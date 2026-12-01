@@ -67,7 +67,7 @@
                             <h5 class="text-2xl font-bold">Phone</h5>
                         </div>
 
-                        <p class="pl-11 font-medium">HP : +62 81382087708</p>
+                        <p class="pl-11 font-medium">HP : +62 852 2197 9613</p>
                     </div>
                     <div class="mb-4">
                         <div class="flex items-center gap-2 mb-2">
@@ -83,12 +83,6 @@
                         <ul class="mt-2 pl-11 font-medium">
                             <li>
                                 <a href="mailto:amk@alifyamudatk.com">amk@alifyamudatk.com</a>
-                            </li>
-                            <li>
-                                <a href="mailto:fadil@alifyamudatk.com">fadil@alifyamudatk.com</a>
-                            </li>
-                            <li>
-                                <a href="mailto:salesfadil@alifyamudatk.com">salesfadil@alifyamudatk.com</a>
                             </li>
                         </ul>
                     </div>
